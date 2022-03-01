@@ -55,3 +55,12 @@ Posisi atau lokasi server terhadap keseluruhan jaringan di MNC Bank
 
 
 <img src="resources/mnc_server_map.png" width="520" height="380">
+
+### **Topology Service**
+####  **1. EBiz**
+####  **2. ATM**
+####  **3. IVR**
+####  **4. CAM**
+####  **5. Motion Middleware**
+
+
