@@ -54,4 +54,4 @@ Berikut daftar server yang tersedia di MNC (Production)
 Posisi atau lokasi server terhadap keseluruhan jaringan di MNC Bank
 
 
-<img src="resources/images/mnc_server_map.png" width="520" height="380">
+<img src="resources/mnc_server_map.png" width="520" height="380">
