@@ -33,3 +33,25 @@
    - Biller
    - dll
 
+
+### **Jaringan Server**
+
+Berikut daftar server yang tersedia di MNC (Production)
+
+
+| Role                 | IP           | Other Description                                                                 |
+| -------------------- | ------------ | --------------------------------------------------------------------------------- |
+| Server EBiz          | 10.172.1.201 | Terletak dalam DMZ                                                                |
+| Server UM            | 10.5.37.200  | Berfungsi sebagai server aplikasi Corporate User Management dan Backend bagi EBiz |
+| Server DB            | 10.5.37.202  | Sebagai server database bagi Server EBiz maupun Server UM                         |
+| Server PSW           | 10.5.37.100  | Sebagai server middleware dan koneksi ke Core dan juga Proswitch Controller       |
+| Server 3rd Interface | 10.5.37.101  | Sebagai server tempat semua interface 3rd party terpasang                         |
+| Server ATM           | 10.5.37.103  | Sebagai server tempat semua aplikasi ATM terpasang                                |
+| Server Repository    | 10.5.37.104  | Sebagai server penampungan sementara file - file backup log dan database          |
+
+### **Lokasi Server**
+
+Posisi atau lokasi server terhadap keseluruhan jaringan di MNC Bank
+
+
+<img src="resources/images/mnc_server_map.png" width="520" height="380">
